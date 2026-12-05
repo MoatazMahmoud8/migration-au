@@ -1,9 +1,9 @@
 {
-  "snapshotDate": "2026-07-29",
+  "snapshotDate": "2026-12-04",
   "items": [
     {
       "subclass": "189",
-      "fee": "AUD $6,140",
+      "fee": "AUD $6,135",
       "note": "Family: +$3,070 per adult \u00b7 +$1,535 per child"
     },
     {
@@ -27,8 +27,7 @@
     },
     {
       "subclass": "858",
-      "fee": "AUD $4,640",
-      "note": "Family: +$2,320 per adult \u00b7 +$1,160 per child"
+      "fee": "AUD $6,235"
     },
     {
       "subclass": "887",
@@ -68,11 +67,13 @@
     },
     {
       "subclass": "417",
-      "fee": "AUD $635"
+      "fee": "AUD $840",
+      "note": "First visa. Second/third visa: AUD $1,000"
     },
     {
       "subclass": "462",
-      "fee": "AUD $635"
+      "fee": "AUD $840",
+      "note": "First visa. Second visa: AUD $1,000"
     },
     {
       "subclass": "132",
@@ -89,33 +90,31 @@
     },
     {
       "subclass": "485",
-      "fee": "AUD $1,730",
-      "note": "Family: +$575 per adult \u00b7 +$290 per child"
+      "fee": "AUD $5,750",
+      "note": "Family: +$2,875 per adult \u00b7 +$1,450 per child"
     },
     {
       "subclass": "300",
-      "fee": "AUD $9,095",
+      "fee": "AUD $11,710",
       "note": "Prospective marriage (fianc\u00e9)"
     },
     {
       "subclass": "309",
-      "fee": "AUD $9,095",
-      "note": "+ AUD $4,550 second instalment when 100 is granted"
+      "fee": "AUD $11,710"
     },
     {
       "subclass": "100",
-      "fee": "AUD $4,550",
-      "note": "2nd instalment paid on permanent grant"
+      "fee": "No charge",
+      "note": "Permanent stage \u2014 included in the Subclass 309 application charge"
     },
     {
       "subclass": "820",
-      "fee": "AUD $9,095",
-      "note": "+ AUD $4,550 second instalment when 801 is granted"
+      "fee": "AUD $11,710"
     },
     {
       "subclass": "801",
-      "fee": "AUD $4,550",
-      "note": "2nd instalment paid on permanent grant"
+      "fee": "No charge",
+      "note": "Permanent stage \u2014 included in the Subclass 820 application charge"
     },
     {
       "subclass": "101",
@@ -233,8 +232,8 @@
     },
     {
       "subclass": "600",
-      "fee": "AUD $190",
-      "note": "Tourist stream (offshore). Onshore extension: AUD $365"
+      "fee": "AUD $250",
+      "note": "Tourist stream (offshore). Onshore: AUD $630"
     },
     {
       "subclass": "601",

@@ -116,15 +116,24 @@ SOURCES: list[ScraperSource] = [
 # ---------------------------------------------------------------------------
 
 def build_firestore_client() -> firestore.Client:
-    """Build Firestore client from base64-encoded service account JSON."""
-    encoded = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON")
-    if not encoded:
+    """Build Firestore client from the service account JSON.
+
+    Accepts the secret in EITHER form: raw JSON (as used by the
+    migrate-au backend) or base64-encoded JSON. Previously only the
+    base64 form was accepted, so a raw-JSON secret crashed the run
+    instantly with a base64 "Incorrect padding" error.
+    """
+    raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON")
+    if not raw:
         raise EnvironmentError(
             "FIREBASE_SERVICE_ACCOUNT_JSON environment variable is not set."
         )
 
-    decoded = base64.b64decode(encoded).decode("utf-8")
-    service_account_info = json.loads(decoded)
+    try:
+        service_account_info = json.loads(raw)
+    except (json.JSONDecodeError, ValueError):
+        decoded = base64.b64decode(raw).decode("utf-8")
+        service_account_info = json.loads(decoded)
 
     credentials = service_account.Credentials.from_service_account_info(
         service_account_info,
